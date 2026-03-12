@@ -1,0 +1,10 @@
+/migrations
+*__pycache__
+.env
+db.sqlite3
+media
+TZ.md
+tasks.json
+*.log
+venv
+.vscode
